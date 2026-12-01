@@ -66,8 +66,8 @@ Weeks are linked as they are posted. Everything is due at **11:59 PM** on the da
 | **[13](weeks/week-13.md)** | Tue 11/17 · Fri 11/20 | Cloud deployment — build, ship, run; settings, secrets and migrations in production; the pipeline; Fri: team time on HW 10 | In-class — Tue 11/17<br>HW 9 — Fri 11/20<br>HW 10 assigned |
 | — | *11/23–27* | *Thanksgiving Break* | — |
 | 14 | Tue 12/1 · Fri 12/4 | Tue: [Quiz 2 review](slides/25a_quiz2_review.pdf), then the deployment lab continued (troubleshooting, team time on HW 10) · Fri: **Quiz 2** · [practice questions](quiz/quiz2-practice.pdf) ([answers](quiz/quiz2-practice-answers.pdf)) | Quiz 2 — Fri 12/4 |
-| 15 | Tue 12/8 · Fri 12/11 | Final presentations | HW 10 (team) — Tue 12/8<br>**Project presentation — Fri 12/11** |
-| — | *12/16–22* | *Exam period* | **Project report — Wed 12/16** |
+| **[15](weeks/week-15.md)** | Tue 12/8 · Fri 12/11 | **Tue: project work day** · Fri: final presentations, ten minutes per team | HW 10 (team) — Tue 12/8<br>**Project presentation — Fri 12/11** |
+| — | *12/16–22* | *Exam period* | **Project report — Wed 12/16, 9:00 AM** (team repo and LMS) |
 
 **HW 6 and HW 10 get longer windows.** HW 6 because 10/16 follows a Monday schedule; HW 10 because Thanksgiving falls between 11/20 and 12/4, so it is due Tue 12/8, the week after Quiz 2.
 

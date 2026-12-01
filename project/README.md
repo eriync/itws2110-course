@@ -73,8 +73,8 @@ compose service so it runs with one command:
 | `api` | Playwright `request` | All five endpoints, the success case and every error case (`401`, `403`, `404`, `422`). | Week 12, as the API lands |
 | `e2e` | Playwright | The two most important pages as a person uses them, including log in. Own data per test. | Midterm: one on the browse page |
 
-A feature without a test at the right level is not done. The presentation runs all three
-suites live, and the paper reports what each covers and one bug a test caught first.
+A feature without a test at the right level is not done. All three suites are checked from
+the `v1.0` tag, and the paper reports what each covers and one bug a test caught first.
 
 ## Who it is for
 
@@ -101,8 +101,8 @@ Four deliverables, each on a day the course is already doing something related.
 |---|---|---|---|
 | **Fri 9/25** (week 5) | **Pitch** | 5 minutes in lab, and `PITCH.md` in the team repo | 15% of project |
 | **Fri 10/30** (week 10) | **Midterm: front-end prototype + API design** | 8 minutes in lab: the React prototype running against fake data, and the API design reviewed on screen | 20% |
-| **Fri 12/11** (week 15) | **Final presentation** | 12 minutes: the deployed app, live; the tests, run live; what you built beyond the minimum; one thing you would reverse | 30% |
-| **Wed 12/16** (exam period) | **Final report** | `REPORT.md`, a six-to-eight page paper: the system, the decisions, the evidence, the process | 35% |
+| **Fri 12/11** (week 15) | **Final presentation** | A 10-minute slot, 8 to present and 2 for questions: a demo of the deployed app, live; what you built beyond the minimum; your next steps | 30% |
+| **Wed 12/16, 9:00 AM** (exam period) | **Final report** | `REPORT.md`, a six-to-eight page paper: the system, the decisions, the evidence, the process. In the team repo and on the LMS | 35% |
 
 Between deliverables the work is the homework: HW 3–5 produce the front end, HW 6–8 the
 back end and auth, HW 9 the API and the wiring, HW 10 the deployment. The project is
@@ -156,23 +156,28 @@ four on the API design. `PROCESS.md` has its first five weekly entries.
 
 ### Fri 12/11 — Final presentation
 
-Twelve minutes, every member speaks, questions go to individuals. Show, in this order:
+A ten-minute slot per team: eight minutes to present and two for questions. Each section
+has one class of 1 hour 50 minutes and up to eight teams, so eight minutes is a hard stop.
+Every member speaks, and questions go to individuals. Show, in this order:
 
-1. The deployed app at its public URL. A user registers, creates the core resource, an
-   admin does something the user cannot. Two minutes; this is the minimum and it should
-   be boring by now. Then, from a clean clone on the podium machine, `docker compose
-   watch` — the same system comes up locally.
+1. The demo: the deployed app at its public URL. Walk through it as a real person would: a
+   user logs in, creates the core resource and uses the main pages, and an admin does
+   something the user cannot. Four minutes.
 2. What you built beyond the minimum, and the evidence that it works or that it mattered —
-   a number, a test, a user's reaction. Five minutes; this is the part we came for.
-3. The three test suites, run live from their compose services, green. Say what each
-   one covers.
-4. One decision you would reverse, and why.
+   a number, a test, a user's reaction. Three minutes; this is the part we came for.
+3. Next steps: what you would build or fix next, and why. One minute.
 
-Tag the release `v1.0` before you present; that tag is what is graded.
+Tag the release `v1.0` before you present; that tag is what is graded. The clean-clone check
+(`docker compose watch` on a fresh copy) and the three test suites are checked afterwards
+from that tag, not live.
+[Week 15's page](../weeks/week-15.md) has the rules for the day, and Tue 12/8 is a work day
+to get the deploy and the presentation ready.
 
 ### Exam period — Final report
 
-`REPORT.md`, a paper of six to eight pages, in the repo by Wed 12/16, five days after the presentation. The template is in the
+`REPORT.md`, a paper of six to eight pages, due **Wed 12/16 at 9:00 AM**, five days after the
+presentation. It goes in two places by then: committed to `main` in the team repo, and
+submitted on the LMS. The template is in the
 team repo and its sections are fixed. It is the record of the system and of the team, and
 it is where the "beyond the minimum" work is argued for with evidence. Roughly:
 

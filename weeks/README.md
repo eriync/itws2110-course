@@ -14,5 +14,6 @@ One page per week: what we cover, what to read, and what is due.
 - [Week 11](week-11.md) — Nov 3 and 6
 - [Week 12](week-12.md) — Nov 10 and 13
 - [Week 13](week-13.md) — Nov 17 and 20
+- [Week 15](week-15.md) — Dec 8 and 11: the project work day, final presentations, and the report
 
 Later weeks are posted as we reach them.

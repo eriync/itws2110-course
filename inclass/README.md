@@ -27,3 +27,7 @@ Tuesday in-class exercises are released here, one directory per session.
   proxy), then the app's production image (FrankenPHP,
   PostgreSQL) on your laptop. Tuesday 11/17; the push is participation. Friday 11/20 is team
   time on [Homework 10](../homework/hw10/README.md), which puts your project on Azure.
+- [Week 14 — log in with RPI](wk14/README.md): your project keeps its own login and gains the
+  course platform's, behind one setting, `PRD`. One script copies in what is the same for every
+  team; then five short steps with two checks. Tuesday 12/1, after the Quiz 2 review; not
+  graded, and needed before your project goes on the showcase.

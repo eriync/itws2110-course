@@ -171,8 +171,9 @@ project:
 | `docker-compose.yml`, `api/Dockerfile`, `web/Dockerfile.dev`, `web/Dockerfile.test` | Built from the repository root, so the builds can see `packages/`; development stays on MySQL |
 | `docker-compose.prod.yml` | `PRD: ${PRD:-false}` |
 
-The step-by-step guide is *Preparing your app* in the platform repository
-(`docs/PREPARING_YOUR_APP.md`). Try the platform mode locally:
+The step-by-step guide is [week 14's in-class page](../../inclass/wk14/README.md), which
+starts with a script that copies in the parts that are the same for every project. Try the
+platform mode locally:
 
 ```bash
 PRD=true docker compose -f docker-compose.prod.yml up --build

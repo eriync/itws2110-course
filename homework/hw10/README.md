@@ -180,9 +180,10 @@ homework grades:
 | Lock files committed | `api/composer.lock` and `web/package-lock.json` | yes |
 
 The two marked *later* are the RPI login through the hub, which your team adds before the
-project goes on the showcase; the pantry example's
+project goes on the showcase. [Week 14's in-class page](../../inclass/wk14/README.md) has the
+steps (Tue 12/1), and the pantry example's
 [`PRD` switch](../../project/pantry-example-final/README.md#logging-in-on-the-course-platform-the-prd-switch)
-shows that change. They are not part of this homework, so expect them to stay red, and your
+is the finished version. They are not part of this homework, so expect them to stay red, and your
 submission to show as not ready, until then.
 
 The advice lines are not graded. One of them, **API routes**, will stay amber: it points
